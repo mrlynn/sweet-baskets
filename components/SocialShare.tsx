@@ -113,7 +113,7 @@ export default function SocialShare({
         </IconButton>
       </Tooltip>
 
-      {typeof navigator !== 'undefined' && navigator.share && (
+      {typeof navigator !== 'undefined' && 'share' in navigator && (
         <Tooltip title="Share">
           <IconButton
             onClick={handleNativeShare}
