@@ -17,6 +17,7 @@ import FadeInCard from '@/components/FadeInCard';
 import SparkleIcon from '@/components/SparkleIcon';
 import SectionHeading from '@/components/SectionHeading';
 import SkipLink from '@/components/SkipLink';
+import InstagramFeed from '@/components/InstagramFeed';
 import OrganizationSchema from '@/components/OrganizationSchema';
 import FavoriteIcon from '@mui/icons-material/Favorite';
 import LocalShippingIcon from '@mui/icons-material/LocalShipping';
@@ -58,7 +59,7 @@ export default function Home() {
       <OrganizationSchema />
       <SkipLink />
       <Header />
-      <Box id="main-content" component="main" sx={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+      <Box id="main-content" component="main" sx={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', width: '100%', overflowX: 'hidden' }}>
         {/* Hero Section */}
         <Box
           sx={{
@@ -804,6 +805,16 @@ export default function Home() {
                 View Full Gallery
               </Button>
             </Box>
+          </Container>
+        </Box>
+
+        {/* Instagram Feed */}
+        <Box sx={{ bgcolor: 'white', py: 8 }}>
+          <Container maxWidth="lg">
+            <SectionHeading subtitle="Follow us on Instagram for daily updates and behind-the-scenes moments">
+              Connect With Us
+            </SectionHeading>
+            <InstagramFeed />
           </Container>
         </Box>
       </Box>

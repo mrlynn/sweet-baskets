@@ -102,19 +102,31 @@ export default function Footer() {
             </Typography>
             <Box sx={{ display: 'flex', gap: 1 }}>
               <IconButton
-                aria-label="Facebook"
+                component="a"
+                href="https://www.facebook.com/sweetbaskets"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Facebook"
                 sx={{ color: 'white', '&:hover': { bgcolor: 'rgba(255, 255, 255, 0.1)' } }}
               >
                 <FacebookIcon />
               </IconButton>
               <IconButton
-                aria-label="Instagram"
+                component="a"
+                href="https://www.instagram.com/sweetbaskets"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Instagram"
                 sx={{ color: 'white', '&:hover': { bgcolor: 'rgba(255, 255, 255, 0.1)' } }}
               >
                 <InstagramIcon />
               </IconButton>
               <IconButton
-                aria-label="Twitter"
+                component="a"
+                href="https://twitter.com/sweetbaskets"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Twitter"
                 sx={{ color: 'white', '&:hover': { bgcolor: 'rgba(255, 255, 255, 0.1)' } }}
               >
                 <TwitterIcon />

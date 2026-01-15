@@ -31,6 +31,14 @@ const photos = [
   { src: '/photos/IMG_7680.jpeg', alt: 'Basket items being organized' },
   { src: '/photos/IMG_7682.jpeg', alt: 'Team working on care packages' },
   { src: '/photos/IMG_7686.jpeg', alt: 'Sweet Baskets volunteers in action' },
+  { src: '/photos/IMG_7840.jpeg', alt: 'Sweet Baskets volunteers and community impact' },
+  { src: '/photos/IMG_7841.jpeg', alt: 'Care package preparation and assembly' },
+  { src: '/photos/IMG_7842.jpeg', alt: 'Volunteers creating care baskets' },
+  { src: '/photos/IMG_7855.jpeg', alt: 'Community members working together' },
+  { src: '/photos/IMG_7857.jpeg', alt: 'Sweet Baskets volunteer activity' },
+  { src: '/photos/IMG_7858.jpeg', alt: 'Care basket assembly and organization' },
+  { src: '/photos/IMG_7860.jpeg', alt: 'Volunteers preparing care packages' },
+  { src: '/photos/IMG_7861.jpeg', alt: 'Sweet Baskets community engagement' },
 ];
 
 export default function GalleryPage() {
