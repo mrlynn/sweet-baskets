@@ -12,7 +12,6 @@ import IconButton from '@mui/material/IconButton';
 import CloseIcon from '@mui/icons-material/Close';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import Image from 'next/image';
 
 // Photo gallery data - easy to update over time
 const photos = [
@@ -39,6 +38,16 @@ const photos = [
   { src: '/photos/IMG_7858.jpeg', alt: 'Care basket assembly and organization' },
   { src: '/photos/IMG_7860.jpeg', alt: 'Volunteers preparing care packages' },
   { src: '/photos/IMG_7861.jpeg', alt: 'Sweet Baskets community engagement' },
+  { src: '/photos/IMG_8665.jpg', alt: 'Sweet Baskets volunteers and care baskets' },
+  { src: '/photos/IMG_8666.jpg', alt: 'Community volunteers assembling care packages' },
+  { src: '/photos/IMG_8669.jpg', alt: 'Care basket preparation and teamwork' },
+  { src: '/photos/IMG_8672.jpg', alt: 'Sweet Baskets event and volunteer activity' },
+  { src: '/photos/IMG_8675.jpg', alt: 'Volunteers organizing comfort items for baskets' },
+  { src: '/photos/IMG_8676.jpg', alt: 'Team working on Sweet Baskets deliveries' },
+  { src: '/photos/IMG_8677.jpg', alt: 'Care packages and community support' },
+  { src: '/photos/IMG_8678.jpg', alt: 'Sweet Baskets volunteers in the community' },
+  { src: '/photos/IMG_8679.jpg', alt: 'Basket assembly and volunteer collaboration' },
+  { src: '/photos/IMG_8680.jpg', alt: 'Sweet Baskets impact and caring volunteers' },
 ];
 
 export default function GalleryPage() {
